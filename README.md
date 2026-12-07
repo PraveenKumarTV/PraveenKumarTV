@@ -55,10 +55,10 @@ const praveen = {
 
 ## 📊 GitHub Analytics
 
-<p align="center">
+<!-- <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PraveenKumarTV&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PraveenKumarTV&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+</p> -->
 
 <p align="center">
   <img width="80%" src="https://streak-stats.demolab.com?user=PraveenKumarTV&theme=tokyonight&hide_border=true" />
